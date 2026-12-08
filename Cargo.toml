@@ -1,0 +1,12 @@
+[package]
+name = "eco-real-estate-audit-registry"
+version = "1.0.0"
+edition = "2024"
+
+[lib]
+name = "eco_real_estate_audit_registry"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-real-estate-audit-registry"
+path = "src/main.rs"
