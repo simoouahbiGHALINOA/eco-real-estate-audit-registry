@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bounded, tamper-evident real-estate audit registry written in Rust.">
+  <title>Real Estate Audit Registry</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17212b; background: #f3f6f7; }
+    body { margin: 0; }
+    main { max-width: 760px; margin: 4rem auto; padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 8px 28px #142b3a16; }
+    h1 { margin-top: 0; color: #125b50; }
+    code { background: #edf2f2; padding: .15rem .35rem; border-radius: 4px; }
+    li { margin: .55rem 0; }
+    a { color: #125b50; }
+    .note { border-left: 4px solid #d59b28; padding: .75rem 1rem; background: #fff8e9; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Real Estate Audit Registry</h1>
+    <p>A bounded Rust library for recording property lifecycle events in a verifiable SHA-256 hash chain.</p>
+    <h2>Domain events</h2>
+    <ul>
+      <li>Property registration and parcel/address details</li>
+      <li>Ownership transfers and inspection outcomes</li>
+      <li>Integer-cent valuations and listing status changes</li>
+    </ul>
+    <h2>Integrity guarantees</h2>
+    <p>The registry enforces registration order, bounded fields and record count, and non-decreasing event time. Verification detects altered records, broken links, and reordering.</p>
+    <p class="note">Hash chaining detects changes; it does not authenticate authors or prevent a complete chain rewrite. This demo is an in-memory library, not a durable or signed legal record system.</p>
+    <p><a href="architecture.md">Architecture and canonical digest format</a> · <a href="https://github.com/simoouahbighalinoa/eco-real-estate-audit-registry">Source repository</a></p>
+  </main>
+</body>
+</html>
