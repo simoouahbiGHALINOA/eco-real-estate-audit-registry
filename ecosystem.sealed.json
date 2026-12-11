@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-real-estate-audit-registry",
+  "iv": "KXhuyVjaimdwQkdR",
+  "authTag": "_aRXtfQxOAIwQlfr4jujaQ",
+  "ciphertext": "GhyrqoVFjIiqroE1cWN5qthMde0ZCVc-_nRPxkFB1gdtbSV0GitZEedkB1Vsrc6am-qrKyDCKAQlToo8bg2WnG52JdKtbIJsqkcstQWZfrb18dTHKZi3OC5wLTUM9L1udUM9daZ4Cp_QPV-8l2nLCZypTmsHeVP7RGKd1wjkzHK5fcx2dZZAhXO9l9vDs4QGqBRmYOPmpsZvI2aTtHWNqz6B68-E8PKeSPoqkCBsqPu461qQ--YrxsEg3-yXeGinsWLrizoDFC4UMTvglBO4-Qwe87fBBKVGQk6ZkLdNjFmYyxz-GP2iSE0eNK2V33gj2Kt6GZGdDp5osz7w7USbVmLa0aO8Onn9r9Nk2vHEi5yPyB13bWF3IvT4KRilchr3T7rJDZYEedpN_p2wpsOFvt97v3QM7DZLq2hIAMBISagtL0dC97Zsd4CvGEeIeahwo3LEEnogbzSkW5-oh-9nxjb9ZjUKiNO3j7kPs7i2iiO3hSYhCRgYgljPZKmHzMps7eTNHjubKZneif0VaT9PsQCgYYC0yHUChIByhv57hwBCiysxwgtqhHWKOW0WgaPjv9PcyEaBF9TKLlvQjzPN-heBCDYj9Exo4nJ9IwmaYmhOrg9IFOd1XIDn4O5-bgAUshsS6FNzU2mTS3A_10SMvQU8N2SIHwkjD6MUdb98LvLxFYvlYoHyPP17lIHtTu1wfDiHnrKVV8oGaptc48LhEPquMA2jHgqMiERr4hABD6j7PUbXLwOn96sT6APiiwLdkQ3ozXbnnXleSot9v7z8_g",
+  "encryptedAt": "2026-12-11T10:36:43.274Z"
+}
