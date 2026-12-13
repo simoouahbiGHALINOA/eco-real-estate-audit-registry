@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 🏗️ 🔨 📋 🔏 🧰 🍋 🐌 Real Estate Audit Registry
 
-**Real Estate Audit Registry** - ECO-SYS Real Estate project focused on audit records, maintained in a dedicated repository.
+**About:** ECO-SYS Real Estate project focused on audit records, maintained in a dedicated repository.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-audit-registry/](https://simoouahbighalinoa.github.io/eco-real-estate-audit-registry/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
